@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="SaaS Launch Checklist. Open your product without surprises.">
+  <rect width="1200" height="360" rx="16" fill="#1e2a5a"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="140" font-size="56" font-weight="700" fill="#fff">SaaS Launch</text>
+    <text x="60" y="204" font-size="56" font-weight="700" fill="#fff">Checklist</text>
+    <text x="60" y="258" font-size="23" fill="#c9d3f7">Open your product without surprises</text>
+    <g font-size="22" fill="#fff">
+      <g fill="#31407d"><rect x="640" y="56" width="500" height="48" rx="8"/><rect x="640" y="116" width="500" height="48" rx="8"/><rect x="640" y="176" width="500" height="48" rx="8"/></g>
+      <rect x="640" y="236" width="500" height="48" rx="8" fill="#ffd36b"/>
+      <g fill="none" stroke="#8fb4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M660 80l8 8 14-16"/><path d="M660 140l8 8 14-16"/><path d="M660 200l8 8 14-16"/></g>
+      <rect x="660" y="250" width="20" height="20" rx="4" fill="none" stroke="#3b2c00" stroke-width="3"/>
+      <text x="700" y="88">A stranger signed up alone</text><text x="700" y="148">A real card was charged</text><text x="700" y="208">Welcome email arrived</text><text x="700" y="268" fill="#3b2c00" font-weight="600">A backup was restored</text>
+    </g>
+    <text x="640" y="320" font-size="18" fill="#c9d3f7">The one people forget</text>
+  </g>
+</svg>
