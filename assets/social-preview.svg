@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <title>SaaS Launch Checklist: open your product without surprises</title>
+  <rect width="1280" height="640" fill="#1e2a5a"/>
+  <g fill="#fff">
+    <text x="80" y="206" font-size="96" font-weight="700" letter-spacing="-2">SaaS</text>
+    <text x="80" y="306" font-size="96" font-weight="700" letter-spacing="-2">Launch</text>
+    <text x="80" y="406" font-size="96" font-weight="700" letter-spacing="-2">Checklist</text>
+  </g>
+  <text x="82" y="476" font-size="32" fill="#c9d3f7">Open your product without surprises</text>
+  <text x="82" y="560" font-size="26" fill="#ffd36b">github.com/ckgiri/saas-launch-checklist</text>
+  <g fill="#31407d"><rect x="680" y="100" width="520" height="92" rx="12"/><rect x="680" y="212" width="520" height="92" rx="12"/><rect x="680" y="324" width="520" height="92" rx="12"/></g>
+  <rect x="680" y="436" width="520" height="92" rx="12" fill="#ffd36b"/>
+  <g fill="none" stroke="#8fb4ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M710 146l13 13 24-27M710 258l13 13 24-27M710 370l13 13 24-27"/></g>
+  <rect x="712" y="466" width="32" height="32" rx="6" fill="none" stroke="#3b2c00" stroke-width="5"/>
+  <g font-size="32" fill="#fff"><text x="774" y="157">A stranger signed up alone</text><text x="774" y="269">A real card was charged</text><text x="774" y="381">Welcome email arrived</text><text x="774" y="493" fill="#3b2c00" font-weight="600">A backup was restored</text></g>
+</svg>
